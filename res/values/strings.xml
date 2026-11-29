@@ -1766,7 +1766,7 @@
     <!-- Anonymous Statistics - Preview -->
 
     <!-- Change Log strings #CM -->
-    <string name="changelog_title">View changelog</string>
+    <string name="changelog_title">View Kousaka changelog</string>
     <string name="changelog_dialog">Changelog</string>
     <string name="changelog_loading">Loading changelog...</string>
     <string name="changelog_error">Unable to load changelog</string>
